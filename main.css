@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(82, 82, 82);
+}
+
+a {
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  font-size: 30px;
+  padding: 2rem;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.head {
+  font-size: 25px;
+  text-align: center;
+  color: white;
+  padding: 2.5rem;
+}
+
+.container {
+  padding: 1.5rem;
+}
+
+.sec tr,
+th,
+td {
+  padding: 2rem;
+  border: 2px solid rgb(21, 21, 21);
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.topSec {
+  background-color: rgb(21, 21, 21);
+  color: white;
+}
+
+.categories,
+td {
+  background-color: white;
+}
+
+table {
+  font-size: 25px;
+  width: 100%;
+  max-width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.index-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.topic-buttons {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.topic-buttons a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: ease-in-out 0.5s;
+
+  width: 150px;
+  height: 70px;
+
+  text-decoration: none;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.topic-buttons a:hover {
+  transform: translateY(-10px);
+}
